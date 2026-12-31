@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#091329">
+  <meta name="description" content="在雨夜巷口的记忆当铺，经营五个夜晚。听人讲述，解开旧物，决定一段记忆的去留。">
+  <title>记忆当铺 · Memory Pawnshop</title>
+  <link rel="icon" href="assets/lantern.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/panels.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/story.js"></script>
+  <script defer src="js/visitors.js"></script>
+  <script defer src="js/art.js"></script>
+  <script defer src="js/instruments.js"></script>
+  <script defer src="js/game.js"></script>
+</head>
+<body>
+  <main id="app" data-screen="home">
+    <div id="scene" aria-hidden="true">
+      <div class="outside"></div><div class="inside"></div><div class="dawn"></div>
+      <canvas id="weather"></canvas>
+      <div class="shade"></div>
+    </div>
+    <div id="stage"></div>
+    <div id="tools" class="tools"></div>
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+    <noscript>请在浏览器中启用 JavaScript 后重新打开《记忆当铺》。</noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "memory-pawnshop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "记忆当铺 · 五个雨夜的像素风叙事解谜游戏，支持可选的本地 AI 对话。",
+  "license": "MIT",
+  "author": "ksjiayu201",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ksjiayu201/memory-pawnshop.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/serve.cjs",
+    "setup:ai": "node tools/setup-ai.cjs",
+    "build": "node tools/standalone.cjs",
+    "test": "node --test"
+  }
+}

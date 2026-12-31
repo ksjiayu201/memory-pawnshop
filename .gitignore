@@ -1,0 +1,36 @@
+# Local inference binaries and model weights
+/server/runtime/
+/server/.setup-*/
+*.gguf
+*.safetensors
+*.exe
+*.dll
+*.dylib
+*.so
+*.so.*
+
+# Builds, test reports and local settings
+/dist/
+/test-results/
+/playwright-report/
+node_modules/
+.env
+.env.*
+*.log
+*.tmp
+*.zip
+*.7z
+*.tar.gz
+
+# OS, editor and coursework files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.doc
+*.docx
+*.pdf
+*.pptx
+*.xlsx
+~$*
